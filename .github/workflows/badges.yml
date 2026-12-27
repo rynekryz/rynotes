@@ -26,4 +26,3 @@ jobs:
           git add assets/badges
           git diff --cached --quiet || git commit -m "Update badges [skip ci]"
           git push
-
